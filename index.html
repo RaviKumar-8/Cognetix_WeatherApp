@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App - Cognetix Task 1</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="card">
+        <div class="search">
+            <input type="text" id="cityInput" placeholder="Enter city name" spellcheck="false">
+            <button id="searchBtn"><img src="https://cdn-icons-png.flaticon.com/512/10905/10905219.png" alt="search" width="20"></button>
+        </div>
+        
+        <div class="error" style="display: none;">
+            <p>Invalid city name. Please try again.</p>
+        </div>
+
+        <div class="weather" style="display: none;">
+            <img src="" class="weather-icon" alt="weather icon">
+            <h1 class="temp">22°C</h1>
+            <h2 class="city">New York</h2>
+            
+            <div class="details">
+                <div class="col">
+                    <p class="humidity">50%</p>
+                    <p>Humidity</p>
+                </div>
+                <div class="col">
+                    <p class="wind">15 km/h</p>
+                    <p>Wind Speed</p>
+                </div>
+            </div>
+            <button id="unitToggle">Switch to °F</button>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
